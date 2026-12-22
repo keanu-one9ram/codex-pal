@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AgentPal</string>
+    <string name="glyph_toy_name">AgentPal</string>
+    <string name="glyph_toy_summary">在手机背面查看语音和 Codex 任务状态。</string>
+    <string name="notification_listener_label">AgentPal</string>
+    <string name="accessibility_service_label">AgentPal 语音检测</string>
+    <string name="accessibility_service_description">在本机识别 Google 或 Gemini 应用的语音面板及 ChatGPT 前台语音控件，显示对应的背屏图案。不会录音。</string>
+    <string name="rotate_title">Glyph 文字自动旋转</string>
+    <string name="rotate_info">玩具选中时，闲置文字跟随手机方向</string>
+</resources>

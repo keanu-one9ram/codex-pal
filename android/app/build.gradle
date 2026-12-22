@@ -1,0 +1,41 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.codex.chatgptglyph"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.codex.chatgptglyph"
+        minSdk 33
+        targetSdk 35
+        versionCode 61
+        versionName "3.4.0"
+    }
+
+    buildTypes {
+        debug {
+            // Public builds have no bundled OAuth client.
+            buildConfigField "String", "CODEX_CLIENT_ID", '"' + (project.findProperty("CODEX_OAUTH_CLIENT_ID") ?: "") + '"'
+        }
+        release {
+            // Preserve the existing GitHub install identity. Same features as local builds.
+            applicationIdSuffix ".community"
+            buildConfigField "String", "CODEX_CLIENT_ID", '"' + (project.findProperty("CODEX_OAUTH_CLIENT_ID") ?: "") + '"'
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    buildFeatures { buildConfig true }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation files("libs/glyph-matrix-sdk-2.0.aar")
+}

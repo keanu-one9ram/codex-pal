@@ -1,7 +1,19 @@
-# Privacy · 隐私
+# AgentPal 3.4.0 · Privacy
 
-Codex Pal Community 3.0 requests no Internet permission and includes no analytics. Android notification access gives broad visibility. Codex Pal filters for the ChatGPT package and processes session notification fields locally to determine the active pattern. Optional accessibility access inspects the active ChatGPT window for voice controls. Neither notification bodies nor screen text are saved or uploaded. Display preferences, status categories and service health are stored locally. Copy diagnostics only when you want to share device model, app version, service states and status classifications via your clipboard.
+**Notification access.** Android grants broad access. AgentPal looks for supported live ChatGPT and Google notifications and uses their status to select a Glyph pattern on your phone. Notification bodies are processed locally.
 
-Revoke access in Android settings. Uninstall to remove local preferences. Opening external links uses your browser and the destination’s privacy policy. Do not post private conversations or credentials in issues.
+**Optional accessibility service.** With your permission, AgentPal checks the active window for ChatGPT voice controls or Gemini panel identifiers. It does not save or upload notification bodies or screen text.
 
-社区版无联网权限，不含分析服务。系统通知使用权范围较广，应用仅在本机筛选 ChatGPT 会话通知、判断状态。可选无障碍功能检查前台 ChatGPT 窗口中的语音控件。不保存或上传通知正文及窗口文字。设置、状态分类和服务状态保存在本机。手动复制的诊断报告包含机型、版本和状态分类。可在系统设置撤销权限，卸载可清除本地设置。外部链接由浏览器打开，适用目标网站隐私政策。请勿在问题反馈中发布私人内容或凭据。
+**Voice Follow.** The app uses available speech and playback indicators. The optional fallback meter requires Android’s microphone permission to measure output levels. It does not record microphone audio or save a volume history. Turn Voice Follow off in the app’s display settings. Other accessibility and notification permissions can be revoked in Android settings.
+
+**Network and local storage.** The app declares Internet access for optional account features. The distributed community APK has no OAuth client configured. Sign-in and account usage retrieval are disabled. Builds configured for account access request usage information directly from OpenAI, store account data locally using encryption and clear that data on sign-out. Display settings and status information stay on the device. Only share copied diagnostics after reviewing them. External links open in your browser.
+
+## 隐私说明
+
+**通知使用权**　Android 授予的通知读取范围较广。AgentPal 在本机识别受支持的 ChatGPT 和 Google 实时通知，根据会话状态切换 Glyph 图案。
+
+**可选的无障碍服务**　授权后，应用检查前台窗口里的 ChatGPT 语音控件或 Gemini 语音面板标识。通知正文和窗口文字不会保存或上传。
+
+**语音跟随**　应用会参考发声和播放状态。可选的输出音量检测需要 Android 麦克风权限。应用不录制麦克风声音，也不保存音量历史。可在应用的显示设置中关闭语音跟随，在系统设置中撤销其他权限。
+
+**联网与本地存储**　应用为可选账号功能声明了联网权限。公开的社区安装包没有配置 OAuth 客户端，无法登录和查询配额。自行配置账号功能的版本会直接向 OpenAI 查询配额，在本机加密保存账号数据，退出登录时清除。显示偏好和状态信息留在设备上。分享诊断信息前请先检查内容。外部链接由浏览器打开。

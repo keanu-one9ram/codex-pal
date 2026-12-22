@@ -1,0 +1,9 @@
+<resources>
+    <integer-array name="surface"><item>0xFFF2F2F2</item><item>0xFF000000</item><item>0xFFEBF2EE</item><item>0xFF000000</item></integer-array>
+    <integer-array name="primary"><item>0xFF1C1C1C</item><item>0xFFF2F2F2</item><item>0xFF151D1A</item><item>0xFFEBF2EE</item></integer-array>
+    <integer-array name="muted"><item>0xFF484848</item><item>0xFFC8C8C8</item><item>0xFF414845</item><item>0xFFC1C8C4</item></integer-array>
+    <integer-array name="panel"><item>0xFFFCFCFC</item><item>0xFF121212</item><item>0xFFF7FEF9</item><item>0xFF151D1A</item></integer-array>
+    <integer-array name="accent"><item>0xFFD71921</item><item>0xFFEC232B</item><item>0xFFD71921</item><item>0xFFEC232B</item></integer-array>
+    <integer-array name="secondary"><item>0xFFF2F2F2</item><item>0xFF1C1C1C</item><item>0xFFEBF2EE</item><item>0xFF151D1A</item></integer-array>
+    <integer-array name="tertiary"><item>0xFF929292</item><item>0xFF929292</item><item>0xFF8B928F</item><item>0xFF8B928F</item></integer-array>
+</resources>

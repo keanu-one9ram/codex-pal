@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AgentPal</string>
+    <string name="glyph_toy_name">AgentPal</string>
+    <string name="glyph_toy_summary">See voice and Codex task activity on the back of your phone.</string>
+    <string name="notification_listener_label">AgentPal</string>
+    <string name="accessibility_service_label">AgentPal voice detection</string>
+    <string name="accessibility_service_description">Show the Glyph pattern when the Gemini voice panel is visible or ChatGPT voice controls are active. Checks Google, Gemini and ChatGPT on this device. No recording.</string>
+    <string name="rotate_title">Glyph text rotation</string>
+    <string name="rotate_info">Idle text follows your phone while the Toy is selected</string>
+</resources>

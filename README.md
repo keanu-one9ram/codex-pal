@@ -1,37 +1,40 @@
-# Codex Pal
+# AgentPal 3.4.0
 
-**Follow Codex tasks and ChatGPT voice sessions on your Glyph Matrix.**
+Watch Codex tasks and voice activity on Glyph Matrix. A hammer means work is in progress, a question mark means Codex needs your input and a ready signal means there’s a result to review. During supported Gemini or ChatGPT voice sessions, Glyph shows an animated voice pattern.
 
-[简体中文](#简体中文) · [Releases](https://github.com/keanu-one9ram/codex-pal/releases) · [Privacy](PRIVACY.md) · [Terms](LICENSE.md)
+[Download the Android APK](https://github.com/keanu-one9ram/codex-pal/releases/download/v3.4.0/AgentPal-3.4.0.apk) · [Checksums and release notes](https://github.com/keanu-one9ram/codex-pal/releases/tag/v3.4.0) · [Android source](android/) · [Privacy](PRIVACY.md)
 
-<img src="images/welcome.png" width="30%" alt="Working animation preview"> <img src="images/patterns.png" width="30%" alt="Four status patterns"> <img src="images/settings.png" width="30%" alt="Display and permission settings">
+## Try it
 
-[Watch the animation · 动画演示](images/demo.mp4)
+1. Use a Nothing phone with Glyph Matrix and Android 13 or later. The layouts target Phone (3) and Phone (4a) Pro. On Phone (4a) Pro, use the always-on Toy. Availability depends on your OS and apps.
+2. Install the community APK. It uses the same Android package and signing certificate as Codex Pal Community 3.0.0. If you already have that version, install the update over it.
+3. Open AgentPal and set it up in Glyph Toys. Review the permissions in [Privacy](PRIVACY.md). Notification access lets AgentPal detect supported live sessions. The other detection options are optional.
+4. Start a task or voice session in the corresponding app. If a pattern does not appear, check the live notification, your selected Toy and the app’s display settings. Signal availability varies by app version and device.
 
-## How it works
+You can download the APK and source without a GitHub account. Basic activity indicators do not need an AgentPal login. The community APK has no OAuth client configured, so account sign-in and quota display are unavailable. The services you use may require their own accounts.
 
-A voice orb means a voice conversation is active. A question mark means Codex needs your input. A ready indicator means work is ready for review. The hammer shows work in progress. If multiple states are present, the first one in this list wins. The Matrix stays off when idle.
+## 中文
 
-The community build works locally, without an account in Codex Pal or internet permission. Start your session in the official ChatGPT Android app. Codex Pal only sees supported live activity notifications. Availability and wording depend on ChatGPT, its language and the OS. It cannot start Remote or retrieve cloud tasks. No quota display is included.
+[下载 Android 安装包](https://github.com/keanu-one9ram/codex-pal/releases/download/v3.4.0/AgentPal-3.4.0.apk) · [源码](android/) · [隐私说明](PRIVACY.md)
 
-## Install
+AgentPal 把 Codex 任务状态和语音活动显示在手机背面的 Glyph Matrix 上。小锤表示正在工作，问号表示等你确认，完成提示表示结果已就绪。支持的 Gemini 和 ChatGPT 语音会话也会触发动态灯效。
 
-1. Use a Nothing Phone with Glyph Matrix and compatible Nothing OS. Layouts target Phone (3) and Phone (4a) Pro. Phone (4a) Pro supports the always-on Toy only. Hardware coverage varies.
-2. Download the community APK from Releases when available. Compare its SHA-256 digest with the accompanying checksum before installation. Allow installation from your browser or file manager only if you trust the download.
-3. Open Codex Pal and enable notification access. Android may restrict sensitive settings on sideloaded apps. Review the app and its permissions before granting access.
-4. Select Codex Pal in Glyph Toys. Leave **Always show activity** on to see supported alerts while another Toy is selected. The optional accessibility service helps identify foreground voice sessions.
-5. Open Settings → Patterns to preview the artwork without changing the back display.
+1. 适用于配备 Glyph Matrix 的 Nothing 手机，最低要求为 Android 13。已为 Phone (3) 和 Phone (4a) Pro 设计布局，后者使用常亮玩具模式。
+2. 安装社区版，已装 Codex Pal 社区版 3.0.0 的用户可以直接覆盖升级。
+3. 打开 AgentPal，在 Glyph Toys 里选中它。阅读[权限说明](PRIVACY.md)后，根据需要开启通知使用权。前台识别和语音跟随均可选。
+4. 在对应应用里发起任务或语音会话。显示效果取决于系统版本、应用版本和实时通知。
 
-## 简体中文
+安装包和源码无需登录 GitHub 即可下载。查看任务状态和语音灯效无需登录 AgentPal。此版本未配置 OAuth 客户端，暂不提供账号登录和配额显示。第三方服务可能需要独立账号。
 
-<img src="images/home-zh.png" width="30%" alt="深色模式首页"> <img src="images/settings-zh.png" width="30%" alt="大字体设置页">
+## Build
 
-在手机背面查看 ChatGPT 语音和 Codex 任务。语音光球、等待回答的问号、就绪提示和工作中的锤子按此顺序显示，闲置时熄灭。社区版无需登录，无联网权限，不显示账户配额。
+Use JDK 17 and Android SDK 35. The Gradle 8.13 wrapper is included. Review the [Glyph Matrix Developer Kit](https://github.com/Nothing-Developer-Programme/GlyphMatrix-Developer-Kit) license and place the original `glyph-matrix-sdk-2.0.aar` in `android/app/libs/`.
 
-1. 适用于带 Glyph Matrix 的 Nothing 手机。已设计 Phone (3) 和 Phone (4a) Pro 两种尺寸，后者仅支持常亮玩具。实际兼容性取决于系统和设备。
-2. 在 Releases 中获取已发布的安装包，核对 SHA-256 后安装。仅对可信来源临时允许安装。
-3. 打开 Codex Pal，允许通知使用权。部分系统可能限制侧载应用的敏感权限，请了解用途后再授权。
-4. 在系统 Glyph Toys 中选中 Codex Pal。开启「始终响应活动状态」可在未选中时显示活动。前台语音检测为可选辅助功能。
-5. 在 ChatGPT 中自行开启语音或 Remote。任务识别依赖实时通知，常规消息不会触发。语言及客户端更新可能影响识别。可在「设置 → 状态图案」预览效果。
+```sh
+cd android
+./gradlew :app:assembleRelease :app:lintRelease
+```
 
-Independent community project. No affiliation with or endorsement by OpenAI or Nothing. ChatGPT, Codex and Glyph Matrix are marks of their respective owners. This repository contains distribution materials only. See [third-party notices](NOTICES.md).
+The output is an unsigned community APK in `app/build/outputs/apk/release/`. The signing key, local configuration and standalone Glyph SDK are excluded. An APK signed with your own key cannot update the published build.
+
+This is an independent community project. OpenAI, Google and Nothing are not affiliated with it. See the [personal use terms](LICENSE.md) and [third-party notices](NOTICES.md). Earlier screenshots and the [original demo](images/demo.mp4) show Codex Pal 3.0.
